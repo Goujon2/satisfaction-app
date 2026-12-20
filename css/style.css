@@ -287,6 +287,10 @@ input[type="text"]:-webkit-autofill:focus {
 }
 .btn-new:hover { border-color: var(--green); background: rgba(29, 158, 117, .08); color: var(--green-dark); }
 
+/* ===== Information RGPD (au-dessus du bouton d'envoi) ===== */
+.privacy-note { font-size: .74rem; line-height: 1.45; color: #6b7a93; margin: 1.1rem 0 .85rem; text-align: center; }
+.privacy-note a { color: #123a86; text-decoration: underline; text-underline-offset: 2px; }
+
 /* ===== Pied de page ===== */
 .app-footer {
   display: inline-flex; align-items: center; gap: .45rem;
